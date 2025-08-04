@@ -1,8 +1,28 @@
 {
-  "name": "js-lesson07-challenge02-solution",
+  "name": "subscription-calculator",
   "version": "1.0.0",
-  "description": "",
+  "description": "A responsive web-based subscription calculator that helps users calculate pricing for different subscription plans and durations",
   "main": "index.html",
-  "dependencies": {},
-  "keywords": []
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Asanag10/subscription-calculator.git"
+  },
+  "keywords": [
+    "calculator",
+    "subscription",
+    "pricing",
+    "javascript",
+    "responsive",
+    "web-app",
+    "html",
+    "css"
+  ],
+  "author": "Asanag10",
+  "license": "MIT",
+  "homepage": "https://github.com/Asanag10/subscription-calculator#readme",
+  "dependencies": {}
 }
